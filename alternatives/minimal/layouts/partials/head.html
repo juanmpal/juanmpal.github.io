@@ -1,0 +1,9 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{ .Description }}">
+<meta name="theme-color" content="#fcfbf8">
+<meta name="robots" content="noindex">
+<title>{{ if not .IsHome }}{{ .Title }} · {{ end }}{{ site.Title }}</title>
+{{ $cssVersion := crypto.SHA256 (os.ReadFile "static/assets/style.css") }}
+<link rel="stylesheet" href="{{ "assets/style.css" | relURL }}?v={{ $cssVersion }}">
+<link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="any">

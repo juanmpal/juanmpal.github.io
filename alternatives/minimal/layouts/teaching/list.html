@@ -1,0 +1,29 @@
+{{ define "main" }}
+<header class="page-heading">
+  <h1>{{ .Title }}</h1>
+  {{ with .Params.subtitle }}<p>{{ . }}</p>{{ end }}
+</header>
+<div class="school-list">
+  {{ range site.Data.teaching.schools }}
+    <section class="school">
+      <header>
+        <h2>{{ .name }}</h2>
+        <p class="metadata">{{ .location }}</p>
+      </header>
+      <ul class="courses">
+        {{ range .courses }}
+          <li>
+            {{ if .url }}
+              <a href="{{ .url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .name }} syllabus (PDF)">{{ .name }}</a>
+            {{ else }}
+              <span>{{ .name }}</span>
+            {{ end }}
+            <span class="metadata course-level">{{ .level }}</span>
+            <span class="metadata course-years">{{ .years }}</span>
+          </li>
+        {{ end }}
+      </ul>
+    </section>
+  {{ end }}
+</div>
+{{ end }}

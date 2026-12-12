@@ -1,0 +1,81 @@
+{{ define "main" }}
+{{ $papers := where .RegularPages "Params.research_type" "working-paper" }}
+{{ $projects := where .RegularPages "Params.research_type" "work-in-progress" }}
+{{ $older := where .RegularPages "Params.research_type" "older-work" }}
+<header class="page-heading"><h1>{{ .Title }}</h1></header>
+{{ with $papers }}
+<section class="listing" aria-labelledby="working-papers">
+  <h2 id="working-papers">Working papers</h2>
+  <ul class="paper-list">
+    {{ range .ByWeight }}
+      <li class="paper">
+        <h3>
+          {{ if .Params.paper_url }}
+            <a href="{{ .Params.paper_url }}" target="_blank" rel="noopener noreferrer">{{ .Title }}</a>
+          {{ else }}
+            {{ .Title }}
+          {{ end }}
+        </h3>
+        <p class="metadata">{{ with .Params.coauthors }}With {{ partial "coauthors.html" . }} · {{ end }}Updated {{ .Params.updated }}</p>
+        {{ with .Params.award }}<p class="award">{{ . }}</p>{{ end }}
+        {{ if or .Content .Params.paper_url .Params.ssrn_url }}
+          <div class="paper-actions">
+            {{ with .Content }}
+              <details class="abstract">
+                <summary>Abstract</summary>
+                <div class="abstract-body">{{ . }}</div>
+              </details>
+            {{ end }}
+            {{ if or .Params.paper_url .Params.ssrn_url }}
+              <div class="paper-links">
+                {{ with .Params.paper_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Paper (PDF)</a>{{ end }}
+                {{ with .Params.ssrn_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">SSRN</a>{{ end }}
+              </div>
+            {{ end }}
+          </div>
+        {{ end }}
+      </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+{{ with $projects }}
+<section class="listing" aria-labelledby="work-in-progress">
+  <h2 id="work-in-progress">Work in progress</h2>
+  <ul class="paper-list">
+    {{ range .ByWeight }}
+      <li class="paper">
+        <h3>
+          {{ if .Params.paper_url }}
+            <a href="{{ .Params.paper_url }}" target="_blank" rel="noopener noreferrer">{{ .Title }}</a>
+          {{ else }}
+            {{ .Title }}
+          {{ end }}
+        </h3>
+        {{ with .Params.coauthors }}<p class="metadata">With {{ partial "coauthors.html" . }}</p>{{ end }}
+        {{ with .Params.award }}<p class="award">{{ . }}</p>{{ end }}
+        {{ with .Content }}
+          <details class="abstract">
+            <summary>Abstract</summary>
+            <div class="abstract-body">{{ . }}</div>
+          </details>
+        {{ end }}
+      </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+{{ with $older }}
+<section class="listing" aria-labelledby="older-work">
+  <h2 id="older-work">Older work</h2>
+  <ul class="paper-list">
+    {{ range .ByWeight }}
+      <li class="paper">
+        <h3><a href="{{ .Params.paper_url }}" target="_blank" rel="noopener noreferrer">{{ .Title }}</a></h3>
+        {{ with .Params.citation }}<p class="metadata">{{ . }}</p>{{ end }}
+      </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+{{ end }}
