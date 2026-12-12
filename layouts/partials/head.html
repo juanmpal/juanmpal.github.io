@@ -7,6 +7,7 @@
 {{ else }}
 <title>{{ .Title }} — {{ site.Title }}</title>
 {{ end }}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Belleza&amp;family=Marcellus&amp;display=swap">
 {{ $cssVersion := crypto.SHA256 (os.ReadFile "static/assets/style.css") }}
 <link rel="stylesheet" href="{{ "/assets/style.css" | relURL }}?v={{ $cssVersion }}">
 <link rel="canonical" href="{{ .Permalink }}">

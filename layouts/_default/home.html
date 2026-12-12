@@ -4,7 +4,7 @@
     <div>
       <h1 id="hero-title">{{ .Params.name }}</h1>
       <p class="hero-role">{{ .Params.role }}</p>
-      <p class="hero-fields"><strong>Research fields:</strong> {{ delimit .Params.research_fields ", " }}.</p>
+      <p class="hero-fields"><strong>Fields:</strong> {{ delimit .Params.research_fields ", " }}.</p>
       <div class="hero-copy">
         {{ .RenderString (dict "display" "block") .Params.summary }}
       </div>
