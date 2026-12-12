@@ -7,8 +7,7 @@
   --line: #d9d9d1;
   --accent: #385f78;
   --accent-dark: #264b63;
-  --serif: Georgia, serif;
-  --sans: Arial, Helvetica, sans-serif;
+  --serif: "Times New Roman", Times, serif;
 }
 * {
   box-sizing: border-box;
@@ -19,9 +18,9 @@ html {
 body {
   margin: 0;
   background: var(--paper);
-  color: var(--ink);
-  font-family: var(--sans);
-  font-size: 15px;
+  color: #000;
+  font-family: var(--serif);
+  font-size: 16px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
 }
@@ -80,7 +79,7 @@ summary:focus-visible {
 .site-name {
   margin-inline-end: auto;
   color: var(--paper);
-  font-size: 20px;
+  font-size: 21px;
   font-weight: 700;
 }
 .site-name-hidden {
@@ -99,7 +98,7 @@ summary:focus-visible {
   display: flex;
   align-items: center;
   gap: 32px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -128,7 +127,7 @@ summary:focus-visible {
 /* Shared labels */
 
 .date {
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -149,20 +148,19 @@ summary:focus-visible {
   align-items: start;
 }
 .hero h1 {
-  font-size: 54px;
+  font-size: 55px;
   margin: 12px 0 14px;
 }
 .hero-role {
   font-family: var(--serif);
-  font-size: clamp(19px, 2vw, 24px);
+  font-size: clamp(20px, calc(2vw + 1px), 25px);
   line-height: 1.3;
   margin: 0 0 28px;
   max-width: 640px;
 }
 .hero-copy {
   max-width: 555px;
-  color: #45514e;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.8;
   margin: 0 0 31px;
   margin-bottom: 20px;
@@ -170,8 +168,7 @@ summary:focus-visible {
 .hero-phd {
   max-width: 555px;
   margin: 0 0 30px;
-  color: #45514e;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.7;
 }
 .hero-photo-wrap {
@@ -220,13 +217,13 @@ section {
   line-height: 1.05;
 }
 .section-heading :is(h1, h2) {
-  font-size: 46px;
+  font-size: 47px;
   margin: 0 0 12px;
 }
 .section-heading .section-desc {
   max-width: 640px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 15px;
   margin: 0;
 }
 
@@ -247,6 +244,9 @@ section {
   font-weight: 400;
   margin: 0 0 12px;
 }
+.paper h3 a {
+  color: var(--accent);
+}
 .paper h3 a:hover {
   text-decoration: underline;
   text-decoration-color: var(--accent);
@@ -255,7 +255,7 @@ section {
 .paper-meta {
   margin: 0;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.6;
 }
 .paper-meta a {
@@ -268,7 +268,7 @@ section {
 }
 .award {
   color: var(--accent-dark);
-  font-size: 12px;
+  font-size: 13px;
   margin: 9px 0 0;
 }
 .paper-links {
@@ -289,7 +289,7 @@ section {
   gap: 10px;
   align-items: center;
   color: var(--accent);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -307,7 +307,7 @@ section {
 }
 .abstract summary:before {
   content: "+";
-  font-size: 19px;
+  font-size: 20px;
   font-weight: 400;
   line-height: 1;
   color: var(--accent);
@@ -318,9 +318,8 @@ section {
 .abstract p {
   text-align: justify;
   font-family: var(--serif);
-  font-size: 18px;
+  font-size: 19px;
   line-height: 1.55;
-  color: #44524d;
   border-left: 2px solid var(--accent);
   padding-left: 22px;
   margin: 16px 0 0;
@@ -351,8 +350,7 @@ section {
   margin: 0 0 5px;
 }
 .wip p {
-  color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   margin: 0;
 }
 
@@ -364,7 +362,6 @@ section {
 
 .spotlight {
   background: var(--paper);
-  color: var(--ink);
 }
 .spotlight-inner {
   display: grid;
@@ -378,7 +375,7 @@ section {
   font-weight: 400;
   line-height: 1.05;
   letter-spacing: -0.04em;
-  font-size: 35px;
+  font-size: 36px;
   margin: 0;
 }
 .news-list {
@@ -396,7 +393,7 @@ section {
   margin: 0;
   font-family: var(--serif);
   line-height: 1.35;
-  font-size: 17px;
+  font-size: 18px;
 }
 
 
@@ -416,12 +413,12 @@ section {
 }
 .school-name {
   font-family: var(--serif);
-  font-size: 21px;
+  font-size: 22px;
   line-height: 1.2;
   margin: 0;
 }
 .school-location {
-  font-size: 11px;
+  font-size: 12px;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--muted);
@@ -437,16 +434,15 @@ section {
   gap: 12px;
   padding: 0 0 13px;
   align-items: baseline;
-  color: #44514d;
-  font-size: 13px;
+  font-size: 14px;
 }
 .course + .course {
   padding-top: 13px;
   border-top: 1px solid #e0e0d8;
 }
 .course a {
+  color: var(--accent);
   font-weight: 700;
-  color: var(--ink);
 }
 .course a:hover {
   text-decoration: underline;
@@ -454,7 +450,7 @@ section {
   text-underline-offset: 3px;
 }
 .course span:nth-child(n + 2) {
-  font-size: 11px;
+  font-size: 12px;
   color: var(--muted);
 }
 
@@ -484,11 +480,11 @@ section {
     position: static;
   }
   .site-name {
-    font-size: 16px;
+    font-size: 17px;
   }
   .main-nav {
     gap: 11px;
-    font-size: 10px;
+    font-size: 11px;
   }
   .hero {
     grid-template-columns: 1fr;
@@ -496,11 +492,11 @@ section {
     padding-bottom: 50px;
   }
   .hero h1 {
-    font-size: 48px;
+    font-size: 49px;
     margin: 0 0 12px;
   }
   .hero-copy {
-    font-size: 15px;
+    font-size: 16px;
   }
   .hero-photo-wrap {
     order: 0;
@@ -516,10 +512,10 @@ section {
   .course {
     grid-template-columns: 1fr 77px 70px;
     gap: 6px;
-    font-size: 12px;
+    font-size: 13px;
   }
   .course span:nth-child(n + 2) {
-    font-size: 10px;
+    font-size: 11px;
   }
   .hero,
   .section {
@@ -529,7 +525,7 @@ section {
     padding-bottom: 58px;
   }
   .section-heading :is(h1, h2) {
-    font-size: 40px;
+    font-size: 41px;
   }
   .spotlight-inner {
     display: block;
@@ -562,7 +558,7 @@ section {
 }
 .older-work h3 {
   font-family: var(--serif);
-  font-size: 27px;
+  font-size: 28px;
   font-weight: 400;
   margin: 0 0 16px;
 }
@@ -577,8 +573,9 @@ section {
   padding: 15px 0;
 }
 .older-work a {
+  color: var(--accent);
   font-family: var(--serif);
-  font-size: 17px;
+  font-size: 18px;
 }
 .older-work a:hover {
   text-decoration: underline;
@@ -586,7 +583,7 @@ section {
 }
 .older-work span {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
 }
 
 
@@ -604,7 +601,7 @@ section {
 }
 .bio-links a {
   color: var(--accent-dark);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.055em;
   text-decoration: underline;
@@ -617,7 +614,7 @@ section {
 }
 .research-subtitle {
   font-family: var(--serif);
-  font-size: 27px;
+  font-size: 28px;
   font-weight: 400;
   letter-spacing: -0.02em;
   margin: 42px 0 16px;
@@ -635,25 +632,26 @@ section {
   padding: 17px 0 18px;
 }
 #research .paper h3 {
-  font-size: 17px;
+  font-size: 18px;
   max-width: none;
   line-height: 1.2;
   margin-bottom: 5px;
   letter-spacing: -0.015em;
 }
 #research .paper-meta {
-  font-size: 14px;
+  font-size: 15px;
 }
 #research .award {
-  color: var(--accent-dark);
-  font-size: 13px;
+  color: var(--muted);
+  font-size: 14px;
+  font-style: italic;
   margin-top: 2px;
 }
 #research .abstract {
   margin-top: 7px;
 }
 #research .abstract p {
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.55;
 }
 .paper-actions {
@@ -692,13 +690,13 @@ section {
   padding-top: 39px;
 }
 #research .subheading h3 {
-  font-size: 27px;
+  font-size: 28px;
 }
 #research .wip {
   padding: 15px 0;
 }
 #research .wip h4 {
-  font-size: 17px;
+  font-size: 18px;
 }
 #research .older-work {
   margin-top: 38px;
@@ -737,13 +735,12 @@ section {
 .hero-fields {
   max-width: 555px;
   margin: 0 0 22px;
-  color: #45514e;
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.6;
 }
 #research .wip .coauthors {
   color: var(--muted);
-  font-size: 14px;
+  font-size: 15px;
   line-height: 1.5;
 }
 #research .wip .award {
@@ -762,7 +759,6 @@ section {
 }
 #research .wip .abstract p {
   margin: 14px 0 0;
-  color: #44524d;
 }
 
 #research .subheading {
@@ -777,7 +773,7 @@ section {
 
 @media (min-width: 1000px) {
   .hero-role {
-    font-size: 19px;
+    font-size: 20px;
     max-width: none;
     white-space: nowrap;
   }

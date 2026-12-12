@@ -8,7 +8,7 @@
         <div class="courses">
           {{ range .courses }}
           <div class="course">
-            {{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }} ↗</a>{{ else }}<span>{{ .name }}</span>{{ end }}
+            {{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>{{ else }}<span>{{ .name }}</span>{{ end }}
             <span>{{ .level }}</span><span>{{ .years }}</span>
           </div>
           {{ end }}
