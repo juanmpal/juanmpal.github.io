@@ -16,7 +16,7 @@
           {{ with .Content }}<details class="abstract"><summary>Abstract</summary>{{ . }}</details>{{ end }}
           {{ if or .Params.paper_url .Params.ssrn_url }}
           <div class="paper-links">
-            {{ with .Params.paper_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Paper</a>{{ end }}
+            {{ with .Params.paper_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">PDF</a>{{ end }}
             {{ with .Params.ssrn_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">SSRN</a>{{ end }}
           </div>
           {{ end }}
