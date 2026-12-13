@@ -3,7 +3,7 @@ title = "Home"
 description = "Juan Martín Pal, Assistant Professor at the PUC-Chile School of Government."
 name = "Juan Martín Pal"
 role = "Assistant Professor · PUC-Chile School of Government"
-research_fields = ["Labor Economics", "Industrial Organization", "Development Economics"]
+research_fields = ["Labor Economics", "Industrial Organization"]
 summary = """I combine design-based methods with structural models to study education policy, human capital accumulation, and labor market outcomes. 
 
 My recent work examines how education policies can be combined to attract top students to teaching, how tuition subsidies create moral hazard, and how grade inflation affects labor market outcomes."""

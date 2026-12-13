@@ -1,7 +1,10 @@
 {{ define "main" }}
 <div class="shell" id="top">
   <section class="section" id="teaching" aria-labelledby="teaching-title">
-    <div class="section-heading"><h2 id="teaching-title">Teaching</h2><p class="section-desc">{{ .Params.subtitle }}</p></div>
+    <div class="section-heading">
+      <h2 id="teaching-title">Teaching</h2>
+      {{ with .Params.subtitle }}<p class="section-desc">{{ . }}</p>{{ end }}
+    </div>
     <div class="teaching-body">
       {{ range site.Data.teaching.schools }}
       <div class="school"><div><p class="school-name">{{ .name }}</p><div class="school-location">{{ .location }}</div></div>

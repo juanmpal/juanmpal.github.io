@@ -10,7 +10,7 @@
       {{ range $papers.ByWeight }}
       <article class="paper">
         <h3><a href="{{ .Params.paper_url }}" target="_blank" rel="noopener noreferrer">{{ .Title }}</a></h3>
-        <p class="paper-meta">{{ with .Params.coauthors }}With {{ partial "coauthors.html" . }} · {{ end }}Updated {{ .Params.updated }}</p>
+        <p class="paper-meta">{{ with .Params.coauthors }}<span class="coauthors">With {{ partial "coauthors.html" . }}</span> · {{ end }}Updated {{ .Params.updated }}</p>
         {{ with .Params.award }}<p class="award">{{ . }}</p>{{ end }}
         <div class="paper-actions">
           {{ with .Content }}<details class="abstract"><summary>Abstract</summary>{{ . }}</details>{{ end }}
